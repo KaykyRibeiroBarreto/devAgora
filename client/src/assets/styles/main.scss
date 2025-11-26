@@ -1,0 +1,15 @@
+@use "./variables" as *;
+
+// Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// Global Styles
+body {
+    font-family: 'inter', sans-serif;
+    background-color: $color-background;
+    color: $text-dark;
+}

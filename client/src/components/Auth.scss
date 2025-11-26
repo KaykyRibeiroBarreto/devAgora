@@ -1,0 +1,64 @@
+@use "sass:color";
+@use "../assets/styles/variables" as *;
+
+.auth-form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+
+   label {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    color: $text-dark;
+   };
+
+   input {
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: all 0.2s ease;
+    font-size: 15px;
+
+        &:focus {
+            border-color: $color-primary;
+            outline: none;
+            box-shadow: 0 0 0 3px color.scale($color-primary-light, $lightness: 40%);
+        }
+     };
+
+    .submit-btn {
+    margin-top: 10px;
+    padding: 12px 18px;
+    background: $color-primary;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+        &:hover {
+        background: color.scale($color-primary-light, $lightness: -10%);
+        }
+    };
+
+    .redirect {
+        text-align: center;
+        font-size: 16px;
+        margin-top: 5px;
+
+        a {
+            color: $color-dark;
+            font-weight: 600;
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+}

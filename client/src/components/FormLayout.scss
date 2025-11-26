@@ -1,0 +1,32 @@
+@use '../assets/styles/variables.scss';
+
+/* Estilos para a página de formulário */
+.form-page {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Estilos para o cartão do formulário */
+.form-card {
+    background-color: variables.$color-background;
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+    padding: 44px;
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+
+    
+
+    h2{
+        color: variables.$color-dark;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: 600;
+        font-size: 2rem;
+        
+    }
+}
